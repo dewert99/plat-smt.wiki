@@ -1,1 +1,1 @@
-[PlatSMT_2024_System_Description.pdf](https://github.com/dewert99/plat-smt/files/15505357/PlatSMT_2024_System_Description.pdf)
+[SMT_COMP_2024.pdf](https://github.com/user-attachments/files/15831541/SMT_COMP_2024.pdf)
